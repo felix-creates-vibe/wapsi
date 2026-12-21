@@ -1,0 +1,8 @@
+{
+  "appId": "com.wapsi.app",
+  "appName": "Wapsi",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "auto"
+  }
+}
